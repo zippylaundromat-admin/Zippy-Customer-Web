@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 export type ServiceGroup = 'Laundry' | 'Dry cleaning' | 'Ironing' | 'Premium'
 export interface Service {
   id: string
@@ -128,4 +129,5 @@ export const serviceGroups: ServiceGroup[] = [
   'Ironing',
   'Premium',
 ]
-export const serviceImage = (image: string) => `/images/services/${image}.jpg`
+export const serviceImage = (image: string) =>
+  assetUrl(`images/services/${image}.jpg`)

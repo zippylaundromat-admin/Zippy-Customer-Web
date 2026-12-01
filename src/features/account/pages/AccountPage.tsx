@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { Link } from 'react-router-dom'
 import { useCustomer } from '../context/CustomerContext'
 import { BookButton } from '@/components/ui/BookButton'
@@ -30,7 +31,7 @@ export function AccountPage() {
           </Link>
         </div>
         <img
-          src="/images/folded-textiles-photo.jpg"
+          src={assetUrl('/images/folded-textiles-photo.jpg')}
           alt="Clean cotton textiles, neatly folded"
           width="150"
           height="150"

@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { useCustomer } from '@/features/account/context/CustomerContext'
@@ -43,7 +44,7 @@ export function SupportPage() {
           </div>
         </div>
         <img
-          src="/images/profile/support.jpg"
+          src={assetUrl('/images/profile/support.jpg')}
           alt="Customer support headset beside a folded towel"
           width="160"
           height="160"

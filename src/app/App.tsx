@@ -1,5 +1,4 @@
 import { AuthProvider } from '@/features/auth/AuthContext'
-import { LocationProvider } from '@/features/branches/context/LocationProvider'
 import { RouterProvider } from 'react-router-dom'
 import { router } from '@/routes/router'
 import { BookingProvider } from '@/features/booking/context/BookingContext'
@@ -9,9 +8,7 @@ export function App() {
     <AuthProvider>
       <CustomerProvider>
         <BookingProvider>
-          <LocationProvider>
-            <RouterProvider router={router} />
-          </LocationProvider>
+          <RouterProvider router={router} />
         </BookingProvider>
       </CustomerProvider>
     </AuthProvider>

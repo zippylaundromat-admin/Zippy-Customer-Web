@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { Link } from 'react-router-dom'
 import { BookButton } from '@/components/ui/BookButton'
 import { Icon } from '@/components/ui/Icon'
@@ -33,7 +34,7 @@ export function Hero() {
         <figure className="hero-visual">
           <img
             className="hero-photo"
-            src="/images/laundry-folding-photo.jpg"
+            src={assetUrl('/images/laundry-folding-photo.jpg')}
             alt="Freshly folded natural fabrics, carefully arranged by hand"
             width="1200"
             height="1800"

@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { BookButton } from '@/components/ui/BookButton'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Icon } from '@/components/ui/Icon'
@@ -53,7 +54,7 @@ export function OffersSection() {
               <small>Dry cleaning only · Minimum order ₹499.</small>
             </div>
             <img
-              src="/images/services/dry-cleaning.jpg"
+              src={assetUrl('/images/services/dry-cleaning.jpg')}
               alt="Navy occasion blazer"
               width="384"
               height="384"

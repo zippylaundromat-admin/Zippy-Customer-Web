@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { useCustomer } from '@/features/account/context/CustomerContext'
@@ -83,7 +84,7 @@ export function ProfilePage() {
         </form>
         <aside className="customer-panel profile-aside">
           <img
-            src="/images/folded-textiles-photo.jpg"
+            src={assetUrl('/images/folded-textiles-photo.jpg')}
             alt="Freshly cared-for laundry"
             width="160"
             height="160"

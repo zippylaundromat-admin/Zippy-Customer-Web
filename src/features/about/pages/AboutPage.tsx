@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { Link } from 'react-router-dom'
 import { CustomerPageHeading } from '@/components/ui/CustomerPageHeading'
 import { cities } from '@/features/branches/data/branches'
@@ -19,7 +20,7 @@ export function AboutPage() {
           </p>
         </div>
         <img
-          src="/images/laundry-folding-photo.jpg"
+          src={assetUrl('/images/laundry-folding-photo.jpg')}
           alt="Clean knitwear being carefully folded by hand"
           width="180"
           height="180"

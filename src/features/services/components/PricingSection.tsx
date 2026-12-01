@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { useState } from 'react'
 import { BookButton } from '@/components/ui/BookButton'
 import { Icon } from '@/components/ui/Icon'
@@ -30,7 +31,7 @@ export function PricingSection({
           />
           <div className="pricing-photo">
             <img
-              src="/images/services/wash-iron.jpg"
+              src={assetUrl('/images/services/wash-iron.jpg')}
               width="384"
               height="384"
               alt="Impeccably pressed pale blue and white shirts"

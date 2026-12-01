@@ -1,3 +1,4 @@
+import { assetUrl } from '@/utils/assetUrl'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 const stories = [
   {
@@ -37,7 +38,7 @@ export function TestimonialsSection() {
           {stories.map((story) => (
             <article className="care-story" key={story.title}>
               <img
-                src={story.image}
+                src={assetUrl(story.image)}
                 alt={story.alt}
                 width="600"
                 height="600"

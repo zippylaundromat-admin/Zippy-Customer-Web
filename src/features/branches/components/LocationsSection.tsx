@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router-dom'
 import { useBooking } from '@/features/booking/context/BookingContext'
 import { BookButton } from '@/components/ui/BookButton'
 import { Icon } from '@/components/ui/Icon'
@@ -11,6 +12,7 @@ export function LocationsSection({
   standalone?: boolean
 }) {
   const booking = useBooking()
+  const navigate = useNavigate()
   const location = useBranchLocation()
   const local = nearestBranches(
     location.position,
@@ -101,7 +103,10 @@ export function LocationsSection({
               </span>
               <button
                 className="text-link"
-                onClick={() => location.selectBranch(branch)}
+                onClick={() => {
+                  location.selectBranch(branch)
+                  navigate('/services')
+                }}
                 disabled={booking.branchId === branch.id}
               >
                 {booking.branchId === branch.id

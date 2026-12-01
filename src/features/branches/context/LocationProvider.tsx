@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router-dom'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useBooking } from '@/features/booking/context/BookingContext'
 import { Icon } from '@/components/ui/Icon'
@@ -16,6 +17,7 @@ import '../styles/location.css'
 
 export function LocationProvider({ children }: { children: ReactNode }) {
   const booking = useBooking()
+  const navigate = useNavigate()
   const [open, setOpen] = useState(() => !readLocationChoice())
   const [position, setPosition] = useState<Coordinates | null>(null)
   const [view, setView] = useState<'city' | 'nearest'>('city')
@@ -91,6 +93,7 @@ export function LocationProvider({ children }: { children: ReactNode }) {
           selectBranch(nearest)
           setRequesting(false)
           setOpen(false)
+          navigate('/services')
           setMessage(
             `Location found. Closest listed branch: ${nearest.name}, ${nearest.city} (${formatDistance(distanceKm(next, nearest))} away).`,
           )
@@ -146,6 +149,7 @@ export function LocationProvider({ children }: { children: ReactNode }) {
           selectBranch(branch)
           setError('')
           setOpen(false)
+          navigate('/services')
           setMessage(
             `${branch.name}, ${branch.city} selected. You can change your location anytime.`,
           )

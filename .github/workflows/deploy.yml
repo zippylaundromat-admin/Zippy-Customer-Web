@@ -34,6 +34,9 @@ jobs:
 
       - run: npm run build -- --base=/Zippy-Customer-Web/
 
+      # GitHub Pages serves this shell for direct links to client-side routes.
+      - run: cp dist/index.html dist/404.html
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3

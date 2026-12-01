@@ -1,9 +1,17 @@
+import { LocationProvider } from '@/features/branches/context/LocationProvider'
 import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import { accountNavigation } from '@/features/account/data/accountNavigation'
 import { SiteHeader } from './SiteHeader'
 import { SiteFooter } from './SiteFooter'
 export function AppLayout() {
+  return (
+    <LocationProvider>
+      <LayoutContent />
+    </LocationProvider>
+  )
+}
+function LayoutContent() {
   const { pathname, hash, key } = useLocation()
   useEffect(() => {
     const customerTitle = accountNavigation

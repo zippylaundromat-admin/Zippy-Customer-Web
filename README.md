@@ -11,6 +11,21 @@ npm run dev
 
 `npm run build` produces the production bundle. The final audit on 26 November 2026 successfully built and browser-tested that bundle. Static hosting needs an `index.html` fallback for client routes. No backend, login service, real payment, or live pickup service is connected.
 
+## GitHub Pages deployment paths
+
+The deployment workflow builds with `--base=/Zippy-Customer-Web/`. Public image URLs use `assetUrl()` from `src/utils/assetUrl.ts`, and the router uses the same `import.meta.env.BASE_URL` as its basename. Local development and a default build continue to use `/`.
+
+The workflow also copies the built HTML shell to `404.html` so direct links and reloads on client-side routes render the app on GitHub Pages. Pages still returns an HTTP 404 status for these fallback requests; in-app navigation uses the client router normally.
+
+Verify the project-path build locally without publishing:
+
+```sh
+npm run build -- --base=/Zippy-Customer-Web/
+npx playwright test --config=playwright.pages.config.ts
+```
+
+The Pages tests check public images across the website, local links, manual and automatic location selection, branch selection, and a complete login-to-booking flow under the project prefix. Completed location selections open `/services`; changing the processing branch inside booking keeps the current booking form.
+
 ## Routes
 
 - `/`: marketing website; all original hero, services, pricing, promotions, locations, stories, FAQs, and booking CTAs remain.

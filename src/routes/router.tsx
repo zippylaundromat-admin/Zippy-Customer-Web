@@ -36,61 +36,67 @@ import {
   TermsPage,
 } from '@/features/legal/pages/LegalPage'
 import { CartPage } from '@/features/cart/pages/CartPage'
-export const router = createBrowserRouter([
-  {
-    path: '/',
-    Component: AppLayout,
-    children: [
-      { index: true, Component: HomePage },
-      {
-        path: 'book',
-        element: (
-          <BookingLogin>
-            <BookingPage />
-          </BookingLogin>
-        ),
-      },
-      { path: 'services', Component: ServicesPage },
-      { path: 'pricing', Component: PricingPage },
-      { path: 'categories', Component: ServicesPage },
-      { path: 'locations', Component: LocationsPage },
-      {
-        Component: AccountLayout,
-        children: [
-          { path: 'account', Component: AccountPage },
-          { path: 'orders', Component: OrdersPage },
-          { path: 'orders/:orderId', Component: OrderDetailsPage },
-          { path: 'orders/:orderId/tracking', Component: OrderTrackingPage },
-          { path: 'orders/:orderId/invoice', Component: OrderInvoicePage },
-          { path: 'profile', Component: ProfilePage },
-          { path: 'addresses', Component: AddressesPage },
-          { path: 'wallet', Component: WalletPage },
-          { path: 'notifications', Component: NotificationsPage },
-          { path: 'reviews', Component: ReviewsPage },
-          { path: 'support', Component: SupportPage },
-          { path: 'settings', Component: SettingsPage },
-          { path: 'security-privacy', Component: SecurityPage },
-          { path: 'offers', Component: OffersPage },
-          { path: 'membership', Component: MembershipPage },
-          { path: 'referrals', Component: ReferralsPage },
-          { path: 'contact', Component: ContactPage },
-          { path: 'about', Component: AboutPage },
-          { path: 'legal', Component: LegalPage },
-          { path: 'information', Component: LegalPage },
-          { path: 'privacy', Component: PrivacyPage },
-          { path: 'terms', Component: TermsPage },
-          { path: 'cart', Component: CartPage },
-        ],
-      },
-      {
-        path: 'saved-addresses',
-        element: <Navigate to="/addresses" replace />,
-      },
-      { path: 'offers-coupons', element: <Navigate to="/offers" replace /> },
-      { path: 'help-support', element: <Navigate to="/support" replace /> },
-      { path: 'contact-us', element: <Navigate to="/contact" replace /> },
-      { path: 'legal-information', element: <Navigate to="/legal" replace /> },
-      { path: '*', Component: NotFoundPage },
-    ],
-  },
-])
+export const router = createBrowserRouter(
+  [
+    {
+      path: '/',
+      Component: AppLayout,
+      children: [
+        { index: true, Component: HomePage },
+        {
+          path: 'book',
+          element: (
+            <BookingLogin>
+              <BookingPage />
+            </BookingLogin>
+          ),
+        },
+        { path: 'services', Component: ServicesPage },
+        { path: 'pricing', Component: PricingPage },
+        { path: 'categories', Component: ServicesPage },
+        { path: 'locations', Component: LocationsPage },
+        {
+          Component: AccountLayout,
+          children: [
+            { path: 'account', Component: AccountPage },
+            { path: 'orders', Component: OrdersPage },
+            { path: 'orders/:orderId', Component: OrderDetailsPage },
+            { path: 'orders/:orderId/tracking', Component: OrderTrackingPage },
+            { path: 'orders/:orderId/invoice', Component: OrderInvoicePage },
+            { path: 'profile', Component: ProfilePage },
+            { path: 'addresses', Component: AddressesPage },
+            { path: 'wallet', Component: WalletPage },
+            { path: 'notifications', Component: NotificationsPage },
+            { path: 'reviews', Component: ReviewsPage },
+            { path: 'support', Component: SupportPage },
+            { path: 'settings', Component: SettingsPage },
+            { path: 'security-privacy', Component: SecurityPage },
+            { path: 'offers', Component: OffersPage },
+            { path: 'membership', Component: MembershipPage },
+            { path: 'referrals', Component: ReferralsPage },
+            { path: 'contact', Component: ContactPage },
+            { path: 'about', Component: AboutPage },
+            { path: 'legal', Component: LegalPage },
+            { path: 'information', Component: LegalPage },
+            { path: 'privacy', Component: PrivacyPage },
+            { path: 'terms', Component: TermsPage },
+            { path: 'cart', Component: CartPage },
+          ],
+        },
+        {
+          path: 'saved-addresses',
+          element: <Navigate to="/addresses" replace />,
+        },
+        { path: 'offers-coupons', element: <Navigate to="/offers" replace /> },
+        { path: 'help-support', element: <Navigate to="/support" replace /> },
+        { path: 'contact-us', element: <Navigate to="/contact" replace /> },
+        {
+          path: 'legal-information',
+          element: <Navigate to="/legal" replace />,
+        },
+        { path: '*', Component: NotFoundPage },
+      ],
+    },
+  ],
+  { basename: import.meta.env.BASE_URL },
+)
