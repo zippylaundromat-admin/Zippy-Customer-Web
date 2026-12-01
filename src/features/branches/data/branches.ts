@@ -1,0 +1,141 @@
+export interface Branch {
+  id: string
+  name: string
+  city: string
+  area: string
+  address: string
+  hours: string
+  /** Approximate area centre for the illustrative directory, not a surveyed storefront. */
+  latitude: number
+  longitude: number
+}
+export const cities = [
+  'Bengaluru',
+  'Mumbai',
+  'Pune',
+  'Nashik',
+  'New Delhi',
+  'Hyderabad',
+] as const
+export const branches: Branch[] = [
+  {
+    id: 'demo-indiranagar',
+    latitude: 12.9719,
+    longitude: 77.6412,
+    name: 'Indiranagar 100ft Rd',
+    city: 'Bengaluru',
+    area: 'Indiranagar, Bengaluru',
+    address: '24, 12th Main Road, Indiranagar, Bengaluru 560038',
+    hours: '8 AM – 10 PM',
+  },
+  {
+    id: 'demo-koramangala',
+    latitude: 12.9345,
+    longitude: 77.6266,
+    name: 'Koramangala 4th Block',
+    city: 'Bengaluru',
+    area: 'Koramangala, Bengaluru',
+    address: '18, 5th Block, Koramangala, Bengaluru 560095',
+    hours: '8 AM – 9:30 PM',
+  },
+  {
+    id: 'demo-whitefield',
+    latitude: 12.9698,
+    longitude: 77.7499,
+    name: 'Whitefield',
+    city: 'Bengaluru',
+    area: 'Whitefield, Bengaluru',
+    address: '12, Whitefield Main Road, Whitefield, Bengaluru 560066',
+    hours: 'Monday – Saturday · 9 AM – 7 PM',
+  },
+  {
+    id: 'demo-mumbai-bandra',
+    latitude: 19.0552,
+    longitude: 72.8295,
+    name: 'Bandra West Studio',
+    city: 'Mumbai',
+    area: 'Bandra West, Mumbai',
+    address: '18, Hill Road, Bandra West, Mumbai 400050',
+    hours: '8 AM – 10 PM',
+  },
+  {
+    id: 'demo-mumbai-andheri',
+    latitude: 19.1363,
+    longitude: 72.8277,
+    name: 'Andheri West Hub',
+    city: 'Mumbai',
+    area: 'Andheri West, Mumbai',
+    address: '42, Link Road, Andheri West, Mumbai 400053',
+    hours: '8 AM – 10 PM',
+  },
+  {
+    id: 'demo-pune-koregaon',
+    latitude: 18.5362,
+    longitude: 73.894,
+    name: 'Koregaon Park Flagship',
+    city: 'Pune',
+    area: 'Koregaon Park, Pune',
+    address: 'Koregaon Park, Pune',
+    hours: '8 AM – 9:30 PM',
+  },
+  {
+    id: 'demo-pune-baner',
+    latitude: 18.559,
+    longitude: 73.7868,
+    name: 'Baner & Balewadi DC',
+    city: 'Pune',
+    area: 'Baner, Pune',
+    address: '12, Baner Road, Baner, Pune 411045',
+    hours: '8:30 AM – 9 PM',
+  },
+  {
+    id: 'demo-pune-kothrud',
+    latitude: 18.5074,
+    longitude: 73.8077,
+    name: 'Kothrud',
+    city: 'Pune',
+    area: 'Kothrud, Pune',
+    address: '27, Paud Road, Kothrud, Pune 411038',
+    hours: 'Monday – Saturday · 9 AM – 7 PM',
+  },
+  {
+    id: 'demo-nashik-college',
+    latitude: 20.0059,
+    longitude: 73.7632,
+    name: 'College Road',
+    city: 'Nashik',
+    area: 'College Road, Nashik',
+    address: '9, College Road, Nashik 422005',
+    hours: 'Monday – Saturday · 9 AM – 7 PM',
+  },
+  {
+    id: 'demo-nashik-gangapur',
+    latitude: 20.0175,
+    longitude: 73.7517,
+    name: 'Gangapur Road',
+    city: 'Nashik',
+    area: 'Gangapur Road, Nashik',
+    address: '31, Gangapur Road, Nashik 422013',
+    hours: 'Monday – Saturday · 9 AM – 7 PM',
+  },
+  {
+    id: 'demo-delhi-saket',
+    latitude: 28.5244,
+    longitude: 77.2066,
+    name: 'Saket & Malviya Nagar',
+    city: 'New Delhi',
+    area: 'Saket, New Delhi',
+    address: 'Saket, New Delhi',
+    hours: '8 AM – 9 PM',
+  },
+  {
+    id: 'demo-hyderabad-hitech',
+    latitude: 17.4474,
+    longitude: 78.3762,
+    name: 'HITEC City Hub',
+    city: 'Hyderabad',
+    area: 'HITEC City, Hyderabad',
+    address: 'HITEC City, Hyderabad',
+    hours: '8 AM – 9 PM',
+  },
+]

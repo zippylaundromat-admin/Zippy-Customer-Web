@@ -1,0 +1,921 @@
+/* Shared finishing layer. Component behavior and route state stay in their features. */
+:root {
+  --color-ink: #153748;
+  --color-muted: #526b7a;
+  --color-border: #dce7ed;
+  --color-pink: #c52267;
+  --color-pink-dark: #a61b56;
+  --color-rose: #c52267;
+  --color-rose-dark: #a61b56;
+  --shadow-card: 0 6px 24px #15374808;
+}
+.button {
+  min-height: 48px;
+  border-radius: 10px;
+  font-weight: 700;
+  box-shadow: none;
+}
+.button:hover {
+  transform: none;
+}
+.button-primary,
+.button-dark,
+.service-bottom .button {
+  color: #fff;
+  background: var(--color-pink);
+  box-shadow: none;
+}
+.button-primary:hover,
+.button-dark:hover,
+.service-bottom .button:hover {
+  color: #fff;
+  background: var(--color-pink-dark);
+  box-shadow: 0 4px 12px #a61b5618;
+}
+.button-outline {
+  background: #fff;
+  border-color: #bdd4e0;
+}
+.button-white {
+  color: #153748;
+  background: #fff;
+}
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  font-weight: 750;
+}
+.announcement {
+  background: #0b5778;
+  color: #fff;
+  font-size: 0.75rem;
+}
+.announcement-detail {
+  opacity: 1;
+}
+.site-header {
+  border-bottom-color: #e3ebef;
+  background: #fffffff5;
+}
+.header-inner {
+  min-height: 82px;
+}
+.desktop-nav a {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.header-book {
+  font-size: 0.8125rem;
+}
+.header-account {
+  background: #f0f6f9;
+}
+.header-account span {
+  font-size: 0.8125rem;
+}
+.header-inbox > span {
+  color: #fff;
+  background: #c52267;
+}
+.brand-subtitle {
+  font-size: 0.5rem;
+  letter-spacing: 0.1em;
+}
+.section-heading :is(h1, h2) {
+  color: #153748;
+  font-size: clamp(1.875rem, 3.4vw, 2.65rem);
+  line-height: 1.22;
+  letter-spacing: -0.045em;
+  font-weight: 750;
+}
+.section-description {
+  max-width: 560px;
+  line-height: 1.75;
+}
+.section-space {
+  padding-block: clamp(56px, 7vw, 96px);
+}
+.home-page .hero {
+  background: #f2f8fb;
+}
+.home-page .hero-grid {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 72px);
+  padding-block: 56px;
+  min-height: auto;
+}
+.home-page .hero-label {
+  color: #006b9e;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+}
+.home-page .hero h1 {
+  color: #153748;
+  font-size: clamp(2.6rem, 4.6vw, 4.1rem);
+  letter-spacing: -0.055em;
+  font-weight: 750;
+  line-height: 1.12;
+  margin-top: 22px;
+}
+.home-page .hero h1 > span {
+  color: #c52267;
+}
+.home-page .hero h1 > span::after {
+  content: none;
+}
+.home-page .hero-copy > p {
+  font-size: 1.0625rem;
+  max-width: 440px;
+  line-height: 1.85;
+  margin-top: 24px;
+}
+.home-page .hero-assurance {
+  font-size: 0.8125rem;
+  gap: 12px 20px;
+  line-height: 1.6;
+}
+.home-page .hero-visual {
+  display: block;
+  position: relative;
+  height: 490px;
+  margin: 0;
+  min-width: 0;
+}
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 66%;
+  border-radius: 16px;
+}
+.hero-photo-caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid #ffffffa0;
+  border-radius: 10px;
+  background: #fffffff2;
+  color: #153748;
+}
+.hero-photo-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  background: #eaf5fb;
+  color: #006b9e;
+  border-radius: 9px;
+}
+.hero-photo-caption strong {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 750;
+  line-height: 1.5;
+}
+.hero-photo-caption div > span {
+  display: block;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: #526b7a;
+  margin-top: 3px;
+}
+.home-page .benefit-strip {
+  border-top: 1px solid #d9e6ee;
+  padding-block: 28px;
+}
+.home-page .benefit strong {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+.home-page .benefit span {
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.service-card {
+  border-color: #e0e9ee;
+  border-radius: 14px;
+  box-shadow: none;
+}
+.service-card:hover {
+  transform: translateY(-3px);
+  border-color: #bfd3df;
+  box-shadow: 0 10px 28px #1537480b;
+}
+.service-card:nth-child(n) .service-copy {
+  background: #fff;
+  padding: 22px 20px;
+}
+.service-image img {
+  aspect-ratio: 1.25;
+}
+.service-tag {
+  color: #153748;
+  background: #fffffff2;
+  font-size: 0.625rem;
+  letter-spacing: 0.05em;
+  padding: 7px 9px;
+}
+.service-copy h3 {
+  font-weight: 750;
+}
+.service-copy > p {
+  min-height: 72px;
+  line-height: 1.75;
+}
+.service-bottom {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.service-bottom .button {
+  min-height: 40px;
+  padding: 10px 13px;
+}
+.process-section {
+  background: #f2f7fa;
+}
+.process-icon {
+  border-radius: 14px;
+  background: #e2f0f7;
+  color: #006b9e;
+  box-shadow: none;
+}
+.process-icon > span {
+  background: #c52267;
+  color: #fff;
+  border-color: #fff;
+}
+.process-step h3 {
+  font-size: 1.125rem;
+  font-weight: 750;
+}
+.process-step p {
+  font-size: 0.9375rem;
+  max-width: 310px;
+  margin-inline: auto;
+  line-height: 1.8;
+}
+.price-panel {
+  background: #fff;
+  border-color: #dce7ed;
+  box-shadow: 0 6px 24px #15374805;
+}
+.price-tabs {
+  background: #f0f5f8;
+}
+.price-tabs .active {
+  background: #006b9e;
+  color: #fff;
+  box-shadow: none;
+}
+.price-table-head {
+  background: #eaf3f8;
+  color: #36596d;
+  font-weight: 700;
+}
+.price-panel-footer,
+.pricing-photo {
+  background: #f5f9fb;
+}
+.offer-card {
+  border-radius: 14px;
+}
+.welcome-offer {
+  color: #fff;
+  background: #0f526e;
+}
+.welcome-offer .offer-label {
+  color: #d5ebf5;
+}
+.welcome-offer .button-white {
+  color: #153748;
+}
+.dryclean-offer {
+  background: #fceef4;
+  color: #153748;
+}
+.dryclean-offer .offer-label {
+  color: #a61b56;
+}
+.offer-card p {
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+.offer-card small {
+  font-size: 0.75rem;
+  opacity: 1;
+}
+.offer-label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.1em;
+}
+.offer-art {
+  opacity: 0.3;
+}
+.locations-section {
+  background: #f4f8fb;
+}
+.location-card {
+  border-color: #e0e9ee;
+  box-shadow: none;
+}
+.location-card.selected {
+  border-color: #006b9e;
+  box-shadow: 0 0 0 1px #006b9e;
+}
+.stories-section {
+  background: #fff;
+}
+.care-story {
+  min-width: 0;
+  overflow: hidden;
+}
+.care-story > img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.care-story:first-child > img {
+  object-position: center;
+}
+.care-story:nth-child(2) > img {
+  object-position: center 38%;
+}
+.care-story:last-child > img {
+  object-position: center 66%;
+}
+.care-story > div {
+  padding-top: 24px;
+}
+.care-story .eyebrow {
+  margin-bottom: 10px;
+  font-size: 0.6875rem;
+}
+.care-story h3 {
+  font-size: 1.1875rem;
+  letter-spacing: -0.025em;
+  line-height: 1.4;
+  font-weight: 750;
+}
+.care-story div > p:last-child {
+  margin-top: 12px;
+  color: #526b7a;
+  line-height: 1.8;
+  font-size: 0.9375rem;
+}
+.faq-list summary {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.faq-list details p {
+  font-size: 0.9375rem;
+}
+.closing-section {
+  color: #fff;
+  background: #0f526e;
+  padding-block: 64px;
+}
+.closing-section::after {
+  content: none;
+}
+.closing-inner .eyebrow {
+  color: #d5ebf5;
+  font-size: 0.75rem;
+}
+.closing-inner p:last-child {
+  color: #d5ebf5;
+  font-size: 1rem;
+}
+.closing-inner h2 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  font-weight: 750;
+}
+.site-footer {
+  background: #f3f7f9;
+  border-top: 1px solid #e2ebef;
+}
+.footer-grid h3 {
+  color: #153748;
+  font-size: 0.875rem;
+}
+.footer-grid > div > a:not(.brand) {
+  font-size: 0.875rem;
+  padding-block: 7px;
+}
+.footer-note,
+.footer-bottom {
+  font-size: 0.75rem;
+  line-height: 1.8;
+}
+.mobile-book-bar {
+  border-top-color: #dce7ed;
+  box-shadow: 0 -4px 20px #15374808;
+}
+/* Consistent field surfaces. A compound field owns its border; its input does not. */
+:is(.customer-form, .form-fields) label {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  font-weight: 650;
+}
+:is(.customer-form, .form-fields) label > small {
+  font-size: 0.8125rem;
+  font-weight: 450;
+}
+:is(.customer-form, .form-fields)
+  :is(input:not([type='checkbox']):not([type='radio']), select, textarea),
+.customer-search input,
+.customer-select-label select,
+.coupon-form input {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 50px;
+  border: 1px solid #cbdbe5;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #214659;
+  font-size: 1rem;
+  font-weight: 450;
+  line-height: 1.5;
+  padding: 12px 14px;
+  box-shadow: none;
+}
+:is(.customer-form, .form-fields) select {
+  padding-right: 36px;
+}
+:is(.customer-form, .form-fields) textarea {
+  min-height: 104px;
+  resize: vertical;
+}
+:is(.customer-form, .form-fields) :is(input, select, textarea):focus-visible,
+.customer-search input:focus-visible,
+.coupon-form input:focus-visible,
+.customer-select-label select:focus-visible {
+  outline: 3px solid #008acb25;
+  outline-offset: 1px;
+  border-color: #0081b9;
+}
+:is(.customer-form, .form-fields)
+  :is(input, select, textarea)[aria-invalid='true'] {
+  border-color: #c53343;
+}
+:is(.customer-form, .form-fields) :is(input, select, textarea):disabled {
+  background-color: #f2f6f8;
+  color: #687f8d;
+  cursor: not-allowed;
+}
+:is(.customer-form, .form-fields) :is(.phone-field, .login-phone) {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  margin-top: 9px;
+  border: 1px solid #cbdbe5;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: none;
+}
+:is(.customer-form, .form-fields) :is(.phone-field, .login-phone):focus-within {
+  border-color: #0081b9;
+  outline: 3px solid #008acb25;
+  outline-offset: 1px;
+}
+:is(.customer-form, .form-fields)
+  :is(.phone-field, .login-phone):has([aria-invalid='true']) {
+  border-color: #c53343;
+}
+:is(.customer-form, .form-fields) :is(.phone-field, .login-phone) > span {
+  flex-shrink: 0;
+  padding-inline: 14px;
+  color: #365d72;
+  border-right: 1px solid #dce7ed;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+:is(.customer-form, .form-fields)
+  :is(.phone-field, .login-phone)
+  > input:not([type='checkbox']):not([type='radio']) {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  border: 0;
+  border-radius: 0 10px 10px 0;
+  background: transparent;
+  box-shadow: none;
+  outline: 0;
+}
+/* Customer pages share the quieter website surfaces and readable type. */
+.customer-workspace,
+.booking-section {
+  background: #f4f8fa;
+}
+.customer-panel,
+.account-sidebar,
+.booking-form-card,
+.booking-summary {
+  border-color: #dce7ed;
+  border-radius: 14px;
+  box-shadow: none;
+}
+.customer-page-heading h1 {
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+.customer-page-heading > div > p:last-child {
+  font-size: 0.9375rem;
+}
+.customer-form-grid {
+  column-gap: 22px;
+  row-gap: 22px;
+}
+.customer-empty {
+  border-style: solid;
+  border-color: #dce7ed;
+  background: #fcfdfe;
+}
+.sidebar-identity {
+  background: #0f526e;
+}
+.sidebar-identity > span:last-child {
+  background: #e6f1f6;
+  color: #0f526e;
+}
+.sidebar-group a.active {
+  background: #eaf3f8;
+  color: #005b86;
+  box-shadow: inset 3px 0 #006b9e;
+}
+.customer-tabs .active {
+  background: #006b9e;
+  color: #fff;
+}
+.customer-table-wrap th {
+  color: #36596d;
+  background: #eef5f8;
+}
+.booking-progress .active > span {
+  color: #fff;
+  background: #c52267;
+}
+.coupon-form button {
+  background: #c52267;
+  color: #fff;
+}
+.coupon-form button:hover {
+  background: #a61b56;
+  color: #fff;
+}
+.customer-modal {
+  border: 1px solid #e0e9ee;
+  border-radius: 18px;
+  box-shadow: 0 24px 100px #15374830;
+}
+.customer-modal-heading h2 {
+  font-weight: 750;
+}
+/* Search and navigation fields use the same legible control sizing. */
+.my-orders .my-orders-search input,
+.account-mobile-select select {
+  min-height: 50px;
+  border: 1px solid #cbdbe5;
+  border-radius: 10px;
+  background-color: #fff;
+  color: #214659;
+  font-size: 1rem;
+}
+.my-orders .my-orders-search input:focus-visible {
+  border-color: #0081b9;
+  outline: 3px solid #008acb25;
+  outline-offset: 1px;
+}
+.my-orders {
+  background: transparent;
+  font-size: 0.875rem;
+}
+.my-orders .my-orders-heading h1 {
+  font-size: clamp(1.6875rem, 2.7vw, 2.25rem);
+  letter-spacing: -0.035em;
+  color: #153748;
+  font-weight: 750;
+}
+.my-orders .my-orders-heading p {
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.my-orders .my-orders-new-booking {
+  background: #c52267;
+  color: #fff;
+  border-radius: 10px;
+  min-height: 44px;
+  font-size: 0.8125rem;
+}
+.my-orders .my-orders-new-booking:hover {
+  background: #a61b56;
+}
+.city-select select {
+  min-height: 42px;
+  font-size: 0.875rem;
+}
+/* Status information stays readable in the compact order timeline. */
+.my-orders .my-orders-heading p,
+.my-orders .my-orders-date {
+  color: #526b7a;
+}
+.my-orders .my-orders-date {
+  font-size: 0.75rem;
+}
+.my-orders .my-orders-tabs button {
+  color: #526375;
+  font-size: 0.8125rem;
+  min-height: 42px;
+}
+.my-orders .my-orders-status {
+  color: #85420e;
+  font-size: 0.75rem;
+}
+.my-orders .is-processing .my-orders-status,
+.my-orders .is-completed .my-orders-status {
+  color: #0a7469;
+}
+.my-orders .is-cancelled .my-orders-status {
+  color: #b42332;
+}
+.my-orders .my-orders-tracking .my-orders-step-label {
+  color: #526375;
+  font-size: 0.8125rem;
+}
+.my-orders .is-done .my-orders-step-label {
+  color: #214659;
+}
+.my-orders .is-current .my-orders-step-label {
+  color: #005b86;
+}
+.my-orders .my-orders-tracking .my-orders-step-state {
+  color: #526375;
+  font-size: 0.75rem;
+}
+.my-orders .is-current .my-orders-step-state {
+  color: #005b86;
+}
+.order-timeline .current .timeline-marker {
+  color: #fff;
+}
+.customer-hero-card {
+  background: #eef6fa;
+  border-color: #dce7ed;
+  border-radius: 14px;
+}
+.customer-hero-card img {
+  object-fit: cover;
+  border-radius: 10px;
+}
+.profile-aside img {
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+@media (max-width: 1100px) {
+  .home-page .hero-grid {
+    gap: 32px;
+  }
+  .home-page .hero-visual {
+    height: 420px;
+  }
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .service-copy > p {
+    min-height: auto;
+  }
+}
+@media (max-width: 760px) {
+  .header-inner {
+    min-height: 72px;
+  }
+  .home-page .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 36px;
+    gap: 32px;
+    text-align: left;
+  }
+  .home-page .hero-copy {
+    max-width: none;
+  }
+  .home-page .hero h1 {
+    font-size: clamp(2.6rem, 8vw, 3.65rem);
+    margin-top: 18px;
+  }
+  .home-page .hero-copy > p {
+    margin-inline: 0;
+    max-width: 540px;
+    font-size: 1rem;
+  }
+  .home-page .hero-actions {
+    justify-content: flex-start;
+  }
+  .home-page .hero-assurance {
+    justify-content: flex-start;
+    margin-top: 20px;
+  }
+  .home-page .hero-visual {
+    width: 100%;
+    max-width: none;
+    height: 380px;
+  }
+  .home-page .benefit-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+  .home-page .benefit {
+    border: 0;
+    padding: 0;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .home-page .benefit span {
+    font-size: 0.75rem;
+  }
+  .hero-photo-caption {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    padding: 14px;
+  }
+  .service-card:nth-child(n) .service-copy {
+    padding: 20px;
+  }
+  .service-copy h3 {
+    font-size: 1.125rem;
+  }
+  .service-copy > p {
+    min-height: auto;
+    font-size: 0.875rem;
+  }
+  .process-step {
+    padding-block: 8px;
+  }
+  .care-story > img {
+    height: 260px;
+  }
+  .stories-grid {
+    gap: 32px;
+  }
+  .offer-card {
+    padding: 28px;
+  }
+  .offer-card h3 {
+    font-size: 1.75rem;
+  }
+  .closing-inner {
+    align-items: flex-start;
+  }
+  .footer-grid {
+    gap: 32px;
+  }
+}
+@media (max-width: 760px) {
+  .header-inner {
+    gap: 10px;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .site-header .brand > span:first-child {
+    width: 36px;
+    height: 36px;
+  }
+  .brand > span:last-child {
+    font-size: 1.5rem;
+  }
+  .brand-subtitle {
+    font-size: 0.375rem;
+    letter-spacing: 0.06em;
+  }
+  .header-account {
+    min-width: 32px;
+    padding: 6px;
+  }
+  .header-book {
+    min-height: 44px;
+    padding: 10px 14px;
+    font-size: 0.8125rem;
+  }
+}
+@media (max-width: 380px) {
+  .header-inner {
+    gap: 8px;
+  }
+  .header-actions {
+    gap: 4px;
+  }
+  .site-header .brand > span:first-child {
+    width: 32px;
+    height: 32px;
+  }
+  .brand > span:last-child {
+    font-size: 1.375rem;
+  }
+  .brand-subtitle {
+    font-size: 0.3125rem;
+  }
+  .header-book {
+    padding-inline: 10px;
+    min-height: 40px;
+    font-size: 0.75rem;
+  }
+  .header-account {
+    min-width: 28px;
+    padding: 4px;
+  }
+}
+@media (max-width: 480px) {
+  .home-page .hero-visual {
+    height: 330px;
+  }
+  .hero-photo-caption strong {
+    font-size: 0.8125rem;
+  }
+  .hero-photo-caption div > span {
+    font-size: 0.75rem;
+  }
+  .hero-photo-icon {
+    display: none;
+  }
+  .home-page .hero-label {
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+  }
+  .home-page .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .home-page .hero-actions .button {
+    width: 100%;
+    font-size: 0.9375rem;
+  }
+  .services-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .service-image img {
+    aspect-ratio: 1.55;
+  }
+  .service-copy > p {
+    min-height: auto;
+  }
+  .service-bottom {
+    flex-wrap: nowrap;
+  }
+  .price-tabs button {
+    font-size: 0.75rem;
+    padding-inline: 5px;
+  }
+  .price-panel-footer {
+    margin-inline: -12px;
+    padding-inline: 12px;
+  }
+  .price-panel-footer > span {
+    font-size: 0.75rem;
+  }
+  .care-story > img {
+    height: 240px;
+  }
+  .form-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .form-fields .full-field {
+    grid-column: auto;
+  }
+  .customer-panel,
+  .booking-form-card {
+    padding: 20px;
+  }
+  .home-page .benefit strong {
+    font-size: 0.75rem;
+  }
+  .home-page .benefit svg {
+    width: 20px;
+  }
+}
+@media print {
+  .customer-workspace,
+  .booking-section {
+    background: #fff;
+  }
+  .invoice-document {
+    box-shadow: none;
+  }
+}

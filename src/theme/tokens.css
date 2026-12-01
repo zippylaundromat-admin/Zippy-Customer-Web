@@ -1,0 +1,32 @@
+@theme {
+  --font-sans:
+    'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --color-primary: #008acb;
+  --color-primary-dark: #006b9e;
+  --color-primary-light: #eaf7fd;
+  --color-primary-soft: #bfe5f7;
+  --color-sky: #38bdf8;
+  --color-background: #f6fafd;
+  --color-surface: #ffffff;
+  --color-ink: #111827;
+  --color-muted: #6b7280;
+  --color-hint: #9ca3af;
+  --color-border: #e0eaf0;
+  --color-divider: #edf3f7;
+  --color-success: #16a34a;
+  --color-warning: #f59e0b;
+  --color-error: #dc2626;
+  --color-premium: #0d9488;
+  --color-pink: #e83e83;
+  --color-pink-dark: #c52267;
+  --color-rose: #e83e83;
+  --color-rose-dark: #c52267;
+  --color-rose-ink: #831442;
+  --color-rose-soft: #f7b8d3;
+  --color-rose-light: #ffeaf3;
+  --color-rose-faint: #fff8fb;
+  --shadow-rose: 0 8px 24px #e83e8324;
+  --radius-card: 1.25rem;
+  --shadow-card: 0 5px 20px #102a3a0f;
+  --shadow-brand: 0 6px 16px #008acb23;
+}

@@ -1,0 +1,378 @@
+/* Flutter OrdersView / OrderCard tokens, isolated from other customer pages. */
+.my-orders {
+  container: orders / inline-size;
+  max-width: 1100px;
+  padding: 12px 12px 28px;
+  background: #f0f7ff;
+  color: #111827;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+.my-orders *,
+.my-orders *::before,
+.my-orders *::after {
+  min-width: 0;
+}
+.my-orders .my-orders-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.my-orders .my-orders-heading h1 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: normal;
+}
+.my-orders .my-orders-heading p {
+  flex-basis: 100%;
+  font-size: 0.75rem;
+  color: #64748b;
+  overflow-wrap: anywhere;
+}
+.my-orders .my-orders-new-booking {
+  min-height: 34px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: #008acb;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.35;
+  box-shadow: none;
+  white-space: normal;
+}
+.my-orders .my-orders-new-booking:hover {
+  background: #006b9e;
+}
+.my-orders .my-orders-search {
+  display: block;
+  margin-bottom: 16px;
+}
+.my-orders .my-orders-search input {
+  display: block;
+  width: 100%;
+  min-height: 40px;
+  padding: 10px 12px;
+  border: 1px solid #e0e7f0;
+  border-radius: 12px;
+  background: #fff;
+  color: #111827;
+  font: inherit;
+}
+.my-orders .my-orders-search input::placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+.my-orders .my-orders-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 4px;
+  margin-bottom: 16px;
+  border-radius: 16px;
+  background: #e6edf5;
+}
+.my-orders .my-orders-tabs button {
+  min-height: 34px;
+  padding: 8px 3px;
+  border-radius: 12px;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  transition:
+    background 160ms ease,
+    color 160ms ease;
+}
+.my-orders .my-orders-tabs [aria-selected='true'] {
+  background: #fff;
+  color: #006b9e;
+}
+.my-orders .my-orders-list {
+  display: grid;
+  gap: 14px 18px;
+  align-items: start;
+}
+.my-orders .my-orders-card {
+  container: order-card / inline-size;
+  padding: 16px;
+  border: 1px solid #b5f4e9;
+  border-radius: 17px;
+  background: #fff;
+  color: #111827;
+  box-shadow: none;
+}
+.my-orders .my-orders-card.is-processing {
+  border-color: #bfe5f7;
+}
+.my-orders .my-orders-card.is-completed {
+  border-color: #edf3f7;
+}
+.my-orders .my-orders-card.is-cancelled {
+  border-color: #ffe0e5;
+}
+.my-orders .my-orders-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 8px;
+  margin-bottom: 14px;
+}
+.my-orders .my-orders-status {
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: #fef3c7;
+  color: #f97316;
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+.my-orders .is-processing .my-orders-status,
+.my-orders .is-completed .my-orders-status {
+  background: #f3fdfc;
+  color: #0d9488;
+}
+.my-orders .is-cancelled .my-orders-status {
+  background: #fee2e2;
+  color: #dc2626;
+}
+.my-orders .my-orders-date {
+  font-size: 0.6875rem;
+  color: #9ca3af;
+  overflow-wrap: anywhere;
+}
+.my-orders .my-orders-card-body {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.my-orders .my-orders-card-body > div {
+  flex: 1;
+}
+.my-orders .my-orders-card-body h2 {
+  font-size: 0.9375rem;
+  font-weight: 800;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.my-orders .my-orders-card-body h2 a:hover {
+  color: #006b9e;
+}
+.my-orders .my-orders-card-body p {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: #64748b;
+  overflow-wrap: anywhere;
+}
+.my-orders .my-orders-card-body > strong {
+  max-width: 45%;
+  font-size: 1.0625rem;
+  font-weight: 800;
+  color: #006b9e;
+  overflow-wrap: anywhere;
+}
+.my-orders .is-completed .my-orders-card-body > strong {
+  color: #1e293b;
+}
+.my-orders .is-cancelled .my-orders-card-body > strong {
+  color: #64748b;
+}
+.my-orders .my-orders-tracking {
+  display: block;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 13px;
+  background: #f7f9fc;
+}
+.my-orders .my-orders-tracking ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.my-orders .my-orders-tracking li {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  padding: 5px 0;
+}
+.my-orders .my-orders-step-icon {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e0e7f0;
+  color: #fff;
+}
+.my-orders .is-current .my-orders-step-icon {
+  background: #008acb;
+}
+.my-orders .is-done .my-orders-step-icon {
+  background: #00c7b1;
+}
+.my-orders .my-orders-step-label {
+  margin-left: 2px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: #9ca3af;
+  overflow-wrap: anywhere;
+}
+.my-orders .is-done .my-orders-step-label {
+  color: #1e293b;
+}
+.my-orders .is-current .my-orders-step-label {
+  color: #006b9e;
+}
+.my-orders .my-orders-step-state {
+  max-width: 5.5rem;
+  font-size: 0.625rem;
+  color: #9ca3af;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.my-orders .is-current .my-orders-step-state {
+  color: #008acb;
+}
+.my-orders .my-orders-cancellation {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 13px;
+  background: #f7f9fc;
+  font-size: 0.6875rem;
+  overflow-wrap: anywhere;
+}
+.my-orders .my-orders-cancellation p {
+  color: #64748b;
+}
+.my-orders .my-orders-cancellation strong {
+  display: block;
+  margin-top: 5px;
+  color: #0d9488;
+  font-weight: 700;
+}
+.my-orders .my-orders-completed-actions {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #edf3f7;
+}
+.my-orders .my-orders-completed-actions > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+.my-orders .my-orders-invoice,
+.my-orders .my-orders-reorder,
+.my-orders .my-orders-review {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 8px 12px;
+  border: 1px solid #e0e7f0;
+  border-radius: 12px;
+  color: #111827;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.my-orders .my-orders-invoice {
+  background: #eaf7fd;
+  color: #006b9e;
+  border-color: transparent;
+}
+.my-orders .my-orders-review {
+  margin-top: 8px;
+  color: #008acb;
+}
+.my-orders .my-orders-invoice svg,
+.my-orders .my-orders-review svg {
+  flex-shrink: 0;
+}
+.my-orders .my-orders-reorder:hover,
+.my-orders .my-orders-review:hover {
+  background: #f0f7ff;
+}
+.my-orders .my-orders-web-actions {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 8px;
+}
+.my-orders .my-orders-web-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  color: #006b9e;
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
+.my-orders .my-orders-web-actions a:hover {
+  text-decoration: underline;
+}
+.my-orders .my-orders-empty {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 7px;
+  padding: 28px;
+  border: 1px solid #e0eaf0b3;
+  border-radius: 16px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 5px 20px #102a3a0f;
+}
+.my-orders .my-orders-empty > svg {
+  margin-bottom: 7px;
+  color: #008acb;
+}
+.my-orders .my-orders-empty h2 {
+  font-size: 1.0625rem;
+  font-weight: 800;
+}
+.my-orders .my-orders-empty p {
+  color: #6b7280;
+}
+.my-orders .my-orders-empty > button {
+  padding: 8px 12px;
+  color: #008acb;
+  font-weight: 700;
+}
+.my-orders :is(a, button, input, [role='tabpanel']):focus-visible {
+  outline: 3px solid #006b9e;
+  outline-offset: 3px;
+}
+@container orders (min-width: 760px) {
+  .my-orders .my-orders-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container orders (max-width: 329px) {
+  .my-orders .my-orders-heading h1 {
+    flex-basis: 100%;
+  }
+  .my-orders .my-orders-heading p {
+    order: 1;
+  }
+  .my-orders .my-orders-new-booking {
+    order: 2;
+    margin-top: 6px;
+  }
+}
+@container order-card (max-width: 290px) {
+  .my-orders .my-orders-completed-actions > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .my-orders .my-orders-tabs button {
+    transition: none;
+  }
+}

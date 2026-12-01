@@ -1,0 +1,292 @@
+/* Color-only website theme inspired by the reference's solid pink headers.
+   Pink owns primary actions and promotional emphasis; sky blue anchors
+   backgrounds, branding, and secondary controls. Layout and behavior stay in
+   index.css and the feature components. */
+
+.announcement {
+  background: var(--color-primary);
+}
+.site-header {
+  border-bottom-color: var(--color-primary-soft);
+}
+.hero {
+  background: linear-gradient(112deg, #f0faff 0%, #eaf7fd 60%, #fff1f7 100%);
+}
+.hero-orbit {
+  background: linear-gradient(140deg, #bfe5f7, #ddf2fc);
+  border-color: #e6f5fd;
+  outline-color: var(--color-primary-soft);
+}
+.hero h1 > span {
+  color: var(--color-pink);
+}
+.hero h1 > span::after {
+  border-top-color: var(--color-pink);
+}
+.hero-label > span {
+  background: var(--color-pink);
+}
+.spark-one,
+.spark-two {
+  color: var(--color-pink);
+}
+.note-care .note-icon {
+  color: var(--color-pink);
+  background: var(--color-rose-light);
+}
+.note-care {
+  border-color: var(--color-rose-soft);
+  box-shadow: var(--shadow-rose);
+}
+.benefit-strip {
+  border-top-color: var(--color-primary-soft);
+}
+
+/* Primary CTAs are vibrant pink everywhere, including the fixed mobile CTA. */
+.button-primary,
+.service-bottom .button {
+  color: #fff;
+  background: var(--color-pink);
+  border-color: transparent;
+  box-shadow: 0 5px 16px #e83e8325;
+}
+.button-primary:hover,
+.service-bottom .button:hover {
+  color: #fff;
+  background: var(--color-pink-dark);
+  box-shadow: var(--shadow-rose);
+}
+.button-outline {
+  color: var(--color-primary-dark);
+  border-color: var(--color-primary-soft);
+  background: var(--color-primary-light);
+  box-shadow: none;
+}
+.button-outline:hover {
+  color: var(--color-primary-dark);
+  background: #d5effc;
+  border-color: var(--color-primary-dark);
+  box-shadow: none;
+}
+.button-white {
+  color: var(--color-rose-ink);
+  background: #fff;
+  box-shadow: none;
+}
+.button-white:hover {
+  color: var(--color-rose-ink);
+  background: var(--color-rose-light);
+}
+.button-dark {
+  color: #fff;
+  background: var(--color-pink);
+}
+.button-dark:hover {
+  background: var(--color-pink-dark);
+}
+.button:disabled {
+  box-shadow: none;
+}
+
+.eyebrow {
+  color: var(--color-pink-dark);
+}
+.service-card {
+  border-color: var(--color-primary-soft);
+}
+.service-card:hover {
+  border-color: var(--color-pink);
+  box-shadow: var(--shadow-rose);
+}
+.service-card:nth-child(even) .service-copy {
+  background: var(--color-rose-faint);
+}
+.service-card:nth-child(odd) .service-copy {
+  background: #f5fbff;
+}
+.service-tag {
+  color: #fff;
+  background: var(--color-pink);
+}
+.service-bottom strong {
+  color: var(--color-primary-dark);
+}
+.process-section {
+  background: linear-gradient(110deg, #eaf7fd, #f6fbff);
+}
+.process-icon {
+  color: var(--color-primary-dark);
+  background: #d9f0fc;
+}
+.process-step:nth-child(2) .process-icon {
+  color: var(--color-pink);
+  background: var(--color-rose-light);
+}
+.process-icon > span {
+  color: #fff;
+  background: var(--color-pink);
+  border-color: var(--color-rose-soft);
+}
+
+/* Solid pink pricing bands follow the supplied reference. */
+.price-tabs {
+  background: var(--color-primary-light);
+}
+.price-tabs button {
+  color: var(--color-primary-dark);
+}
+.price-tabs .active {
+  color: #fff;
+  background: var(--color-pink);
+  box-shadow: 0 2px 8px #e83e8324;
+}
+.price-table-head {
+  color: #fff;
+  background: var(--color-pink);
+  border-radius: 7px;
+  font-weight: 800;
+}
+.price-panel {
+  border-color: var(--color-primary-soft);
+}
+.price-panel-footer,
+.pricing-photo {
+  background: var(--color-primary-light);
+}
+.add-service {
+  color: var(--color-primary-dark);
+  border-color: var(--color-primary-soft);
+  background: var(--color-primary-light);
+}
+.add-service:hover:not(:disabled) {
+  color: #fff;
+  background: var(--color-primary);
+  border-color: var(--color-primary-dark);
+}
+
+.welcome-offer {
+  color: #fff;
+  background: linear-gradient(
+    115deg,
+    var(--color-pink),
+    var(--color-pink-dark)
+  );
+}
+.welcome-offer .offer-label {
+  color: #fff;
+}
+.welcome-offer .button-white {
+  color: var(--color-rose-ink);
+}
+.dryclean-offer {
+  color: var(--color-primary-dark);
+  background: linear-gradient(120deg, #eaf7fd, #bfe5f7);
+}
+.dryclean-offer .offer-label {
+  color: var(--color-pink-dark);
+}
+.locations-section {
+  background: linear-gradient(110deg, #eaf7fd, #f1faff);
+}
+.location-card.selected {
+  border-color: var(--color-primary-dark);
+  box-shadow: 0 5px 22px #008acb15;
+}
+.location-card:nth-child(even) .location-icon {
+  color: var(--color-pink);
+  background: var(--color-rose-light);
+}
+.selected .branch-label {
+  color: var(--color-pink-dark);
+}
+
+.stories-section {
+  background: linear-gradient(180deg, #fff, var(--color-rose-light));
+}
+.story-card {
+  border-color: var(--color-rose-soft);
+}
+.quote-mark {
+  color: var(--color-pink);
+}
+.story-card:nth-child(2) {
+  background: #f2faff;
+  border-color: var(--color-primary-soft);
+}
+.story-card:nth-child(2) .quote-mark {
+  color: var(--color-primary-dark);
+}
+.story-card:nth-child(odd) .story-avatar {
+  color: #fff;
+  background: var(--color-pink);
+}
+.faq-list details[open] {
+  border-bottom-color: var(--color-rose-soft);
+}
+.faq-list details[open] summary,
+.faq-list details[open] summary > span {
+  color: var(--color-pink-dark);
+}
+.closing-section {
+  background: linear-gradient(
+    110deg,
+    var(--color-primary) 0%,
+    var(--color-primary-dark) 45%,
+    var(--color-pink) 75%,
+    var(--color-pink-dark) 100%
+  );
+}
+.closing-inner .eyebrow {
+  color: #fff;
+}
+.site-footer {
+  background: #eaf7fd;
+}
+.mobile-book-bar {
+  border-top-color: var(--color-rose-soft);
+}
+
+/* Carry the same hierarchy through guest booking without altering states. */
+.booking-section {
+  background: linear-gradient(120deg, #eaf7fd, #f8fcff 65%, #fff3f8);
+}
+.summary-icon {
+  color: var(--color-pink);
+  background: var(--color-rose-light);
+}
+.booking-summary h2 {
+  color: var(--color-pink-dark);
+}
+.booking-progress .active {
+  color: var(--color-pink-dark);
+}
+.booking-progress .active > span {
+  color: #fff;
+  background: var(--color-pink);
+  border-color: var(--color-pink);
+}
+.booking-service.chosen {
+  border-bottom-color: var(--color-rose-soft);
+}
+.quantity-control button:hover:not(:disabled) {
+  color: var(--color-primary-dark);
+  background: var(--color-primary-light);
+}
+.coupon-form button {
+  background: var(--color-pink);
+}
+.coupon-form button:hover {
+  background: var(--color-pink-dark);
+}
+.handover-options .active {
+  color: var(--color-primary-dark);
+  background: var(--color-primary-light);
+  border-color: var(--color-primary-dark);
+}
+.review-block {
+  background: var(--color-primary-light);
+}
+.receipt-id {
+  background: var(--color-rose-light);
+  color: var(--color-rose-ink);
+}

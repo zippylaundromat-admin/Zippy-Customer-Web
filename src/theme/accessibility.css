@@ -1,0 +1,199 @@
+/* Verified contrast treatments keep the exact blue and pink brand surfaces. */
+.announcement {
+  color: #001018;
+}
+.announcement-detail {
+  opacity: 1;
+}
+.button-primary,
+.service-bottom .button,
+.button-dark,
+.service-tag,
+.price-tabs .active,
+.price-table-head,
+.sidebar-group a.active,
+.sidebar-identity > span:last-child,
+.process-icon > span,
+.story-card:nth-child(odd) .story-avatar,
+.booking-progress .active > span,
+.order-timeline .current .timeline-marker,
+.customer-tabs .active,
+.header-inbox > span,
+.coupon-form button {
+  color: #230914;
+}
+.button-primary:hover,
+.service-bottom .button:hover,
+.button-dark:hover,
+.coupon-form button:hover {
+  color: #fff;
+}
+.button-outline,
+.button-white {
+  color: #005b86;
+}
+.button-outline:hover,
+.button-white:hover {
+  color: #005b86;
+}
+.price-table-head {
+  padding-inline: 14px;
+}
+.price-tabs button:not(.active) {
+  color: #365d72;
+}
+.sidebar-identity {
+  background: linear-gradient(125deg, #006b9e, #005b86);
+}
+.sidebar-identity > p {
+  color: #fff;
+}
+.sidebar-identity > span:last-child {
+  background: #e83e83;
+}
+.welcome-offer {
+  color: #230914;
+  background: linear-gradient(115deg, #e83e83, #f779ac);
+}
+.welcome-offer .offer-label {
+  color: #230914;
+}
+.offer-card p,
+.offer-card small {
+  opacity: 1;
+}
+.closing-section {
+  color: #001018;
+  background: linear-gradient(
+    110deg,
+    #008acb 0%,
+    #008acb 45%,
+    #e83e83 85%,
+    #e83e83 100%
+  );
+}
+.closing-inner .eyebrow,
+.closing-inner p:last-child {
+  color: #001018;
+}
+.wallet-hero,
+.membership-current {
+  background: linear-gradient(115deg, #006b9e, #005b86 70%, #b51c60);
+}
+.wallet-hero p,
+.wallet-hero span,
+.membership-current .eyebrow,
+.membership-current > p:not(.eyebrow) {
+  color: #fff;
+}
+.customer-tabs > button,
+.customer-tabs > a {
+  color: #35586d;
+}
+.customer-tabs .active {
+  color: #230914;
+}
+.customer-modal .terms-checkbox,
+.terms-checkbox {
+  color: #526b7a;
+}
+.success-text {
+  color: #116e5e;
+}
+.summary-reassurance {
+  color: #087064;
+}
+.profile-aside p,
+.customer-callout {
+  color: #486879;
+}
+.rating-field label {
+  color: #748895;
+}
+.rating-field .filled {
+  color: #c52267;
+}
+.customer-search input::placeholder,
+.form-fields input::placeholder,
+.form-fields textarea::placeholder,
+.customer-form input::placeholder,
+.customer-form textarea::placeholder {
+  color: #5b7080;
+  opacity: 1;
+}
+@media (prefers-contrast: more) {
+  :focus-visible {
+    outline-width: 4px;
+  }
+}
+
+.story-avatar {
+  color: #006b9e;
+}
+.customer-table-wrap th {
+  color: #230914;
+}
+html {
+  scroll-padding-top: calc(var(--site-header-height, 87px) + 24px);
+}
+.header-inner {
+  flex-wrap: wrap;
+}
+.header-actions {
+  margin-left: auto;
+}
+.hero h1 > span {
+  white-space: normal;
+}
+.service-copy h3,
+.booking-service strong,
+.price-row-name strong {
+  overflow-wrap: anywhere;
+}
+.account-sidebar {
+  top: calc(var(--site-header-height, 87px) + 18px);
+  max-height: calc(100svh - var(--site-header-height, 87px) - 36px);
+}
+.booking-summary {
+  top: calc(var(--site-header-height, 87px) + 18px);
+}
+.customer-notice {
+  top: calc(var(--site-header-height, 87px) + 12px);
+}
+.booking-form-card h2 {
+  scroll-margin-top: calc(var(--site-header-height, 87px) + 24px);
+}
+.customer-table-wrap:focus-visible {
+  outline: 3px solid #006b9e;
+  outline-offset: 3px;
+}
+
+/* Intrinsic sizing lets enlarged text reflow without clipping content. */
+.hero-copy,
+.pricing-grid > *,
+.footer-grid > * {
+  min-width: 0;
+}
+.hero-label {
+  max-width: 100%;
+}
+.hero h1,
+.section-heading :is(h1, h2),
+.hero-label,
+.footer-grid {
+  overflow-wrap: anywhere;
+}
+.price-tabs button {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.price-panel-footer {
+  flex-wrap: wrap;
+}
+.booking-progress li {
+  flex: 1;
+  min-width: 0;
+  flex-wrap: wrap;
+  overflow-wrap: anywhere;
+}

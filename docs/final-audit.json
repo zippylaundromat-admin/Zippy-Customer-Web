@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-26",
+  "scope": "ZippyWeb/zippy-laundry-web only; no Flutter or backend modifications",
+  "result": "All requested checks passed on the production bundle in headless Chrome",
+  "checks": {
+    "typescript": {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    "productionBuild": {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    "browser": {
+      "command": "PLAYWRIGHT_SERVER_MODE=production PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' npm run test:e2e",
+      "stats": {
+        "startTime": "2026-11-26T11:06:10.044Z",
+        "duration": 49910.596000000005,
+        "expected": 24,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "htmlReport": "playwright-report/index.html",
+      "jsonReport": "test-results/results.json"
+    },
+    "responsive": {
+      "routes": 31,
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1024,
+        1440,
+        1920
+      ],
+      "pageOverflowFailures": 0,
+      "runtimeErrors": 0,
+      "brokenImages": 0,
+      "includesMissingOrderAndUnknownRoute": true
+    },
+    "textResize": {
+      "percent": 200,
+      "routes": 9,
+      "viewportWidths": [
+        320,
+        768,
+        1440
+      ],
+      "pageOverflowFailures": 0
+    },
+    "accessibility": {
+      "engine": "axe-core via Playwright",
+      "tags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "pages": 26,
+      "viewportWidths": [
+        390,
+        1440
+      ],
+      "additionalOpenDialogs": 5,
+      "violations": 0
+    },
+    "lint": {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "errors": 0,
+      "warnings": 4,
+      "details": [
+        "CustomerContext.tsx and BookingContext.tsx co-export hooks and providers (Fast Refresh guidance)",
+        "SiteFooter.tsx reads the current year during render",
+        "SecurityPage.tsx reads the initial clock during render"
+      ]
+    }
+  },
+  "verifiedFlows": [
+    "Guest pickup and branch drop-off; service selection, quantity limits, city/branch, schedule validation, coupons and confirmation",
+    "First-order coupon rejects repeat guest bookings; seeded sample orders do not consume eligibility",
+    "Booking to Orders, tracking through delivery, immutable invoice details, local PDF download, print CSS and one review per completed order",
+    "Cancellation before collection refunds once; reorder respects basket limits",
+    "Wallet top-ups, dues, partial invoice payment, repeated wallet rejection, mock online failure/cancel/success and payment history",
+    "Profile editing, address add/edit/default/delete and address-linked checkout on mobile",
+    "Notifications, read filters, preferences, consent, local support tickets and close action",
+    "Membership previews, referral clipboard, offers, basket, legacy aliases and workspace reset",
+    "Deletion-code cooldown, wrong attempts, lockout, expiry and local request confirmation",
+    "Skip link, mobile navigation and Escape, modal focus trap/restoration, short landscape and reduced-motion accessibility scans"
+  ],
+  "fixes": [
+    "Accessible contrast on exact sky-blue and vibrant-pink surfaces, headings, badges, cards, tables and muted text",
+    "Standalone page headings and pricing route content; basket navigation and legal workspace selection",
+    "Mobile Book Now closes navigation; nested interactive saved-address label corrected",
+    "Dialog keyboard Tab/Shift-Tab trap and focus restoration",
+    "Workspace reset clears basket, coupon, city and branch",
+    "Relative font sizing, reflow at 200% text size and grid min-content fixes for hero, pricing, footer and booking steps",
+    "Sticky header height measured for content offsets; invoice horizontal table region is keyboard accessible",
+    "First-order coupon eligibility checked against confirmed guest orders"
+  ],
+  "visualReview": {
+    "screenshotsInspected": [
+      "1440px customer workspace",
+      "390px orders",
+      "390px invoice",
+      "768px home",
+      "1440px booking"
+    ],
+    "branding": [
+      "#008ACB",
+      "#E83E83"
+    ],
+    "method": "Manual screenshot inspection; no approved full-page pixel baseline was supplied"
+  },
+  "limitations": [
+    "Chrome automation with viewport emulation; physical devices, Safari and Firefox were not tested",
+    "Automated accessibility checks and keyboard scenarios do not establish complete WCAG conformance; no screen-reader audit was performed",
+    "Guest state remains in memory and resets on reload; payments, tracking, support and account actions remain static demos",
+    "Static hosting must provide an index.html fallback for client routes; deployment configuration was not changed"
+  ]
+}

@@ -1,0 +1,80 @@
+.customer-modal:has(.booking-login) {
+  width: min(460px, calc(100% - 32px));
+  padding: clamp(20px, 5vw, 32px);
+}
+.booking-login .login-emblem {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  color: var(--color-primary-dark);
+  background: var(--color-primary-light);
+}
+.booking-login .eyebrow {
+  font-size: 0.75rem;
+}
+.booking-login .login-description {
+  margin: 12px 0 24px;
+  color: #526b7a;
+  font-size: 1rem;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.booking-login .login-form label {
+  font-size: 0.875rem;
+}
+.booking-login .login-phone {
+  display: flex;
+  align-items: center;
+  margin-top: 9px;
+  border: 1px solid #dce9f1;
+  border-radius: 9px;
+}
+.booking-login .login-phone > span {
+  padding: 0 14px;
+  border-right: 1px solid var(--color-border);
+  font-size: 1rem;
+}
+.booking-login .login-form .login-phone input {
+  min-width: 0;
+  margin: 0;
+  border: 0;
+}
+.booking-login .login-form > .button {
+  align-self: stretch;
+  width: 100%;
+  background: var(--color-pink-dark);
+  color: #fff;
+}
+.booking-login .login-form .login-otp {
+  letter-spacing: 0.4em;
+  font-size: 1.5rem;
+}
+.booking-login .login-form .login-code-hint {
+  margin: -8px 0 0;
+  padding: 12px;
+  background: var(--color-primary-light);
+  border-radius: 9px;
+}
+.booking-login .login-form .field-error {
+  margin: 0;
+}
+.booking-login .login-edit {
+  align-self: center;
+  font-size: 0.875rem;
+}
+.booking-login .login-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  color: #526b7a;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.booking-login .login-note svg {
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
